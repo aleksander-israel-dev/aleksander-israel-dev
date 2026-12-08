@@ -17,9 +17,7 @@ I've been coding for about 10 months. I'm stronger on the backend than on the fr
 
 ## Projects
 
-- **[MatchMe](LINK)** - Full-stack friend-matching app built with two teammates (Spring Boot, PostgreSQL, Next.js). I built the photo upload with Cloudinary, the geolocation and distance matching, and the chat UI, and I fixed the final bugs before the defense.
-- **[movies-api](LINK)** - REST API for movies, built in a team with Spring Boot.
-- **[itinerary-prettifier](LINK)** - Java command-line tool that turns raw flight itineraries into readable text.
+
 
 ## Right now
 
