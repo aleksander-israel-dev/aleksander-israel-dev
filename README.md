@@ -29,5 +29,5 @@ I've been coding for about 10 months. I'm stronger on the backend than on the fr
 
 ## Contact
 
-- LinkedIn: [[your-link](https://www.linkedin.com/in/aleksander-israel/)](LINK)
-- Email: your@email.com
+- LinkedIn: [[your-link](https://www.linkedin.com/in/aleksander-israel/)]
+- Email: aleksander.ai.israel@email.com
