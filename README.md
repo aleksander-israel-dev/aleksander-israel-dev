@@ -27,5 +27,5 @@ I've been coding for about 10 months. I'm stronger on the backend than on the fr
 
 ## Contact
 
-- LinkedIn: [[your-link](https://www.linkedin.com/in/aleksander-israel/)]
+- LinkedIn: [[LinkedIn](https://www.linkedin.com/in/aleksander-israel/)]
 - Email: aleksander.ai.israel@email.com
